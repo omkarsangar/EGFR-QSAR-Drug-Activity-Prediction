@@ -58,6 +58,7 @@ Final Scaffold Test
 ![EGFR QSAR Scaffold Test](EGFR_QSAR_Scaffold_Test.png)
 
 The plot shows the difference between actual and predicted pChEMBL values for unseen chemical scaffolds.
+
 Key Findings
 
 The model performed better on a random split than on scaffold-based validation. This suggests limited generalization to chemically distinct, unseen scaffolds.
